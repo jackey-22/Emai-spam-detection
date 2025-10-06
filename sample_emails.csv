@@ -1,0 +1,9 @@
+body,subject,sender_ip,domain_age_days
+"Free money offer! Click now to claim your prize! Limited time only!","Amazing Deal - Act Now!",blacklist_ip,5
+"Hello, this is a reminder about our meeting tomorrow at 2 PM","Meeting Reminder",192.168.1.100,365
+"URGENT! Your account will be suspended unless you click this link immediately","Account Suspension Warning",suspicious_ip,2
+"Thank you for your purchase. Your order #12345 has been shipped","Order Confirmation",shop.example.com,1200
+"Win a free iPhone! No purchase necessary! Click here to enter!","FREE iPhone Contest",promo_server,10
+"Your monthly report is ready for download from our secure portal","Monthly Report Available",secure.company.com,800
+"Congratulations! You have won $1000000 in our lottery!","LOTTERY WINNER!!!",fake_lottery.com,1
+"Please review the attached proposal and let me know your thoughts","Proposal Review Request",office.network,500
